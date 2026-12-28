@@ -4,7 +4,7 @@ title: Markdown
 channel:
   - posts
 uid: 01a2b49e-6cca-7827-85f3-8943694d26b9
-updated: 2026-12-28T01:09:58.073Z
+updated: 2026-12-28T01:10:52.104Z
 draft: true
 ---
 
@@ -214,20 +214,6 @@ The rendered output looks like this:
 
 ```js
 console.log("Hello, world");
-```
-
-For the language codes `bash`, `shell`, `sh`, `zsh`, the reversed code block style is used, for example:
-
-````markdown
-```shell
-npm install @11ty/eleventy @x-govuk/nhsuk-eleventy-plugin
-```
-````
-
-The rendered output looks like this:
-
-```shell
-npm install @11ty/eleventy @x-govuk/nhsuk-eleventy-plugin
 ```
 
 ## Emphasised text
