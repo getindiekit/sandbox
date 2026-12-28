@@ -4,7 +4,7 @@ title: Markdown
 channel:
   - posts
 uid: 01a2b49e-6cca-7827-85f3-8943694d26b9
-updated: 2026-12-28T00:47:02.564Z
+updated: 2026-12-28T00:49:09.016Z
 draft: true
 ---
 
@@ -304,28 +304,6 @@ I need to highlight these ==important words==.
 The rendered output looks like this:
 
 I need to highlight these ==important words==.
-
-## Subscript and superscript text
-
-For subscript text, use one tilde symbol (`~`) before and after the characters.
-
-```text
-H~2~O
-```
-
-The rendered output looks like this:
-
-H~2~O
-
-For superscript text, use one caret symbol (`^`) before and after the characters.
-
-```text
-X^2^
-```
-
-The rendered output looks like this:
-
-X^2^
 
 ## Links
 
