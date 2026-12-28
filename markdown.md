@@ -4,7 +4,7 @@ title: Markdown
 channel:
   - posts
 uid: 01a2b49e-6cca-7827-85f3-8943694d26b9
-updated: 2026-12-28T00:51:25.115Z
+updated: 2026-12-28T01:09:58.073Z
 draft: true
 ---
 
@@ -192,7 +192,7 @@ To include code blocks in your documentation, you should use fenced code blocks 
 
 The rendered output looks like this:
 
-```text
+```
 {
   "firstName": "Florence",
   "lastName": "Nightingale",
@@ -271,7 +271,7 @@ The rendered output looks like this:
 
 To show inserted text, use 2 plus signs (`++`) before and after the words. You can use this alongside the syntax for [deleted text](#deleted-text).
 
-```text
+```markdown
 I need to ~~remove~~ ++insert++ a word.
 ```
 
@@ -283,7 +283,7 @@ I need to ~~remove~~ ++insert++ a word.
 
 To highlight words, use 2 equal signs (`==`) before and after the words.
 
-```text
+```markdown
 I need to highlight these ==important words==.
 ```
 
