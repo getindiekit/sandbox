@@ -4,7 +4,7 @@ title: Markdown
 channel:
   - posts
 uid: 01a2b49e-6cca-7827-85f3-8943694d26b9
-updated: 2026-12-28T00:49:09.016Z
+updated: 2026-12-28T00:51:25.115Z
 draft: true
 ---
 
@@ -205,23 +205,15 @@ The rendered output looks like this:
 This feature allows you to add color highlighting different programming languages. To add syntax highlighting, specify a language next to the backticks before the fenced code block.
 
 ````markdown
-```json
-{
-  "firstName": "Florence",
-  "lastName": "Nightingale",
-  "age": 34
-}
+```js
+console.log("Hello, world");
 ```
 ````
 
 The rendered output looks like this:
 
-```json
-{
-  "firstName": "Florence",
-  "lastName": "Nightingale",
-  "age": 34
-}
+```js
+console.log("Hello, world");
 ```
 
 For the language codes `bash`, `shell`, `sh`, `zsh`, the reversed code block style is used, for example:
@@ -236,12 +228,6 @@ The rendered output looks like this:
 
 ```shell
 npm install @11ty/eleventy @x-govuk/nhsuk-eleventy-plugin
-```
-
-The rendered output looks like this:
-
-```js { .nhsuk-code--button }
-console.log("Hello, world");
 ```
 
 ## Emphasised text
