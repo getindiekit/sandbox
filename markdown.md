@@ -4,6 +4,7 @@ title: Markdown
 channel:
   - posts
 uid: 01a2b49e-6cca-7827-85f3-8943694d26b9
+updated: 2026-12-28T00:47:02.564Z
 draft: true
 ---
 
@@ -72,46 +73,6 @@ The rendered output looks like this:
 
 > No society can legitimately call itself civilised if a sick person is denied aid because of lack of means.
 > -- Nye Bevan, 1952
-
-## Alerts
-
-Alerts, based on the blockquote syntax, can be used emphasise critical information.
-
-### Note and tip alerts
-
-```markdown
-> [!NOTE]
-> Highlights information that users should take into account, even when skimming.
-
-> [!TIP]
-> Optional information to help a user be more successful.
-
-> [!IMPORTANT]
-> Key information users need to know to achieve their goal.
-
-> [!WARNING]
-> Urgent info that needs immediate user attention to avoid problems.
-
-> [!CAUTION]
-> Advises about risks or negative outcomes of certain actions.
-```
-
-The rendered output looks like this:
-
-> [!NOTE]
-> Highlights information that users should take into account, even when skimming.
-
-> [!TIP]
-> Optional information to help a user be more successful.
-
-> [!IMPORTANT]
-> Key information users need to know to achieve their goal.
-
-> [!WARNING]
-> Urgent info that needs immediate user attention to avoid problems.
-
-> [!CAUTION]
-> Advises about risks or negative outcomes of certain actions.
 
 ## Lists
 
